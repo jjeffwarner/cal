@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Voice Assistant</title>
+</head>
+<body>
+<div id="app">
+    <div id="sidebar">
+        <img id="cal-image" src="./src/assets/images/CAL7000.jpg" alt="CAL 7000"/>
+    </div>
+
+    <div id="main">
+        <div id="status-bar">
+            <div id="status-dot" class="ready"></div>
+            <span id="status-text">Ready</span>
+        </div>
+
+        <div id="conversation"></div>
+
+        <div id="controls">
+            <button id="talk-btn">Hold to Talk</button>
+            <button id="clear-btn">Clear</button>
+        </div>
+    </div>
+</div>
+<script src="./src/main.js" type="module"></script>
+</body>
+</html>
